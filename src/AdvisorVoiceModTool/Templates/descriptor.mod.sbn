@@ -1,0 +1,5 @@
+name="{{ mod_display_name | string.replace '\"' '\\\"' }}"
+version="{{ mod_version }}"
+supported_version="{{ supported_game_version_with_prefix }}"
+tags={ "Sound" }
+picture="thumbnail.png"

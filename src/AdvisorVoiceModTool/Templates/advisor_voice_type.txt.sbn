@@ -1,0 +1,4 @@
+{{ voice_type_id }} = {
+	name = "{{ localization_key }}"
+	icon = "gfx/interface/icons/{{ mod_id }}_icon.dds"
+}

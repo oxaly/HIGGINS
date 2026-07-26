@@ -1,0 +1,1154 @@
+{
+    "categories":  {
+                       "1005":  "Science",
+                       "1016":  "Paragon",
+                       "1002":  "Military",
+                       "1006":  "Other",
+                       "1014":  "Firstcontact",
+                       "1004":  "Exploration",
+                       "1017":  "Respons",
+                       "1013":  "Event",
+                       "1018":  "Tutorial",
+                       "1003":  "Civilian",
+                       "1001":  "Affairs",
+                       "1011":  "Astralplanes"
+                   },
+    "tracks":  {
+                   "10001":  {
+                                 "title":  "Sample Vo",
+                                 "description":  ""
+                             },
+                   "10002":  {
+                                 "title":  "Situation Log",
+                                 "description":  ""
+                             },
+                   "10003":  {
+                                 "title":  "Tutorial Agenda Available",
+                                 "description":  ""
+                             },
+                   "10004":  {
+                                 "title":  "Tutorial Agenda Ready",
+                                 "description":  ""
+                             },
+                   "10005":  {
+                                 "title":  "Alien Empire Communication",
+                                 "description":  ""
+                             },
+                   "10006":  {
+                                 "title":  "Alien Vessel Encountered",
+                                 "description":  ""
+                             },
+                   "10007":  {
+                                 "title":  "Discovery Detected",
+                                 "description":  ""
+                             },
+                   "10008":  {
+                                 "title":  "Spaceborne Encounter",
+                                 "description":  ""
+                             },
+                   "10009":  {
+                                 "title":  "System Survey Complete",
+                                 "description":  ""
+                             },
+                   "10010":  {
+                                 "title":  "Unidentified Object",
+                                 "description":  ""
+                             },
+                   "10011":  {
+                                 "title":  "Debris Analysed",
+                                 "description":  ""
+                             },
+                   "10012":  {
+                                 "title":  "Pre Sapient Uplifted",
+                                 "description":  ""
+                             },
+                   "10013":  {
+                                 "title":  "Primitive Enlighted",
+                                 "description":  ""
+                             },
+                   "10014":  {
+                                 "title":  "Research Complete",
+                                 "description":  ""
+                             },
+                   "10015":  {
+                                 "title":  "Special Project Complete",
+                                 "description":  ""
+                             },
+                   "10016":  {
+                                 "title":  "Species Modified",
+                                 "description":  ""
+                             },
+                   "10017":  {
+                                 "title":  "Tile Blocker Clear",
+                                 "description":  ""
+                             },
+                   "10018":  {
+                                 "title":  "Building Ruined",
+                                 "description":  ""
+                             },
+                   "10019":  {
+                                 "title":  "Colonization Progress",
+                                 "description":  ""
+                             },
+                   "10020":  {
+                                 "title":  "Colony Established",
+                                 "description":  ""
+                             },
+                   "10021":  {
+                                 "title":  "Planet In Revolt",
+                                 "description":  ""
+                             },
+                   "10022":  {
+                                 "title":  "Construction Complete",
+                                 "description":  ""
+                             },
+                   "10023":  {
+                                 "title":  "Ships Upgraded",
+                                 "description":  ""
+                             },
+                   "10024":  {
+                                 "title":  "Alien Federation Formed",
+                                 "description":  ""
+                             },
+                   "10025":  {
+                                 "title":  "Enemy Declared War",
+                                 "description":  ""
+                             },
+                   "10026":  {
+                                 "title":  "Federation Formed",
+                                 "description":  ""
+                             },
+                   "10027":  {
+                                 "title":  "Generic War Declare",
+                                 "description":  ""
+                             },
+                   "10028":  {
+                                 "title":  "Incoming Transmission",
+                                 "description":  ""
+                             },
+                   "10029":  {
+                                 "title":  "Player Declare War",
+                                 "description":  ""
+                             },
+                   "10030":  {
+                                 "title":  "Alien Spaceport Engaged",
+                                 "description":  ""
+                             },
+                   "10031":  {
+                                 "title":  "Colony Ship Under Attack",
+                                 "description":  ""
+                             },
+                   "10032":  {
+                                 "title":  "Construction Ship Under Attack",
+                                 "description":  ""
+                             },
+                   "10033":  {
+                                 "title":  "Evade Hostile Fleet",
+                                 "description":  ""
+                             },
+                   "10034":  {
+                                 "title":  "Fleet Detected",
+                                 "description":  ""
+                             },
+                   "10035":  {
+                                 "title":  "Hostile Fleet Detected",
+                                 "description":  ""
+                             },
+                   "10036":  {
+                                 "title":  "Hostile Fleet Engaged",
+                                 "description":  ""
+                             },
+                   "10037":  {
+                                 "title":  "Hostile Station Engaged",
+                                 "description":  ""
+                             },
+                   "10038":  {
+                                 "title":  "Science Ship Under Attack",
+                                 "description":  ""
+                             },
+                   "10039":  {
+                                 "title":  "Spaceport Under Attack",
+                                 "description":  ""
+                             },
+                   "10040":  {
+                                 "title":  "Station Under Attack",
+                                 "description":  ""
+                             },
+                   "10041":  {
+                                 "title":  "Enemy Invasion Defeated",
+                                 "description":  ""
+                             },
+                   "10042":  {
+                                 "title":  "Enemy Troops Landing",
+                                 "description":  ""
+                             },
+                   "10043":  {
+                                 "title":  "Invasion Enemy Won",
+                                 "description":  ""
+                             },
+                   "10044":  {
+                                 "title":  "Invasion Failed",
+                                 "description":  ""
+                             },
+                   "10045":  {
+                                 "title":  "Invasion Progress",
+                                 "description":  ""
+                             },
+                   "10046":  {
+                                 "title":  "Invasion Success",
+                                 "description":  ""
+                             },
+                   "10047":  {
+                                 "title":  "Colony Ship Destroyed",
+                                 "description":  ""
+                             },
+                   "10048":  {
+                                 "title":  "Construction Ship Destroyed",
+                                 "description":  ""
+                             },
+                   "10049":  {
+                                 "title":  "Fleet Destroyed",
+                                 "description":  ""
+                             },
+                   "10050":  {
+                                 "title":  "Frontier Outpost Lost",
+                                 "description":  ""
+                             },
+                   "10051":  {
+                                 "title":  "Military Station Lost",
+                                 "description":  ""
+                             },
+                   "10052":  {
+                                 "title":  "Mining Station Lost",
+                                 "description":  ""
+                             },
+                   "10053":  {
+                                 "title":  "Observation Post Lost",
+                                 "description":  ""
+                             },
+                   "10054":  {
+                                 "title":  "Research Station Lost",
+                                 "description":  ""
+                             },
+                   "10055":  {
+                                 "title":  "Science Ship Destroyed",
+                                 "description":  ""
+                             },
+                   "10056":  {
+                                 "title":  "Spaceport Lost",
+                                 "description":  ""
+                             },
+                   "10057":  {
+                                 "title":  "Wormhole Station Lost",
+                                 "description":  ""
+                             },
+                   "10058":  {
+                                 "title":  "Tut Evil Vir Amoebas",
+                                 "description":  ""
+                             },
+                   "10059":  {
+                                 "title":  "Tut Evil Vir Asistance Shut Down",
+                                 "description":  ""
+                             },
+                   "10060":  {
+                                 "title":  "Tut Evil Vir Assistance Mode On",
+                                 "description":  ""
+                             },
+                   "10061":  {
+                                 "title":  "Tut Evil Vir Dwam",
+                                 "description":  ""
+                             },
+                   "10062":  {
+                                 "title":  "Tut Evil Vir Error",
+                                 "description":  ""
+                             },
+                   "10063":  {
+                                 "title":  "Tut Evil Vir Error Assistance Mode Off",
+                                 "description":  ""
+                             },
+                   "10064":  {
+                                 "title":  "Tut Evil Vir Greeting",
+                                 "description":  ""
+                             },
+                   "10065":  {
+                                 "title":  "Tut Msg Astral Action Screen",
+                                 "description":  ""
+                             },
+                   "10066":  {
+                                 "title":  "Tut Msg Astral Rift Window",
+                                 "description":  ""
+                             },
+                   "10067":  {
+                                 "title":  "Tut Msg Astral Thread Discovered",
+                                 "description":  ""
+                             },
+                   "10068":  {
+                                 "title":  "Tut Msg Science Ship Symbol",
+                                 "description":  ""
+                             },
+                   "10069":  {
+                                 "title":  "Tut Msg Unpause Galaxy Map",
+                                 "description":  ""
+                             },
+                   "10072":  {
+                                 "title":  "Event Fallen Empire Advisor",
+                                 "description":  ""
+                             },
+                   "10073":  {
+                                 "title":  "Event First Colony Advisor",
+                                 "description":  ""
+                             },
+                   "10074":  {
+                                 "title":  "Event First Contact Neutral Advisor",
+                                 "description":  ""
+                             },
+                   "10075":  {
+                                 "title":  "Event First Contact Xenophile Advisor",
+                                 "description":  ""
+                             },
+                   "10076":  {
+                                 "title":  "Event First Contact Xenophobe Advisor",
+                                 "description":  ""
+                             },
+                   "10077":  {
+                                 "title":  "Event First Discovery Advisor",
+                                 "description":  ""
+                             },
+                   "10078":  {
+                                 "title":  "Event Negative Income Advisor",
+                                 "description":  ""
+                             },
+                   "10079":  {
+                                 "title":  "Event Potential Colony Advisor",
+                                 "description":  ""
+                             },
+                   "10080":  {
+                                 "title":  "Event Surverying Advisor",
+                                 "description":  ""
+                             },
+                   "10081":  {
+                                 "title":  "Advisor Tutorial Firstcontact Cloaking Generators",
+                                 "description":  ""
+                             },
+                   "10082":  {
+                                 "title":  "Advisor Tutorial Firstcontact Detection Arrays",
+                                 "description":  ""
+                             },
+                   "10083":  {
+                                 "title":  "Advisor Tutorial Firstcontact Diplomacy",
+                                 "description":  ""
+                             },
+                   "10084":  {
+                                 "title":  "Advisor Tutorial Firstcontact Observation Post",
+                                 "description":  ""
+                             },
+                   "10085":  {
+                                 "title":  "Advisor Tutorial Firstcontact Preftl Society Discovered",
+                                 "description":  ""
+                             },
+                   "10087":  {
+                                 "title":  "Advisor Tutorial Legendary Leader",
+                                 "description":  ""
+                             },
+                   "10088":  {
+                                 "title":  "Advisor Tutorial Planetary Governor",
+                                 "description":  ""
+                             },
+                   "10089":  {
+                                 "title":  "Advisor Clicking Respons",
+                                 "description":  ""
+                             },
+                   "10090":  {
+                                 "title":  "Autocratic Exceutor Intro",
+                                 "description":  ""
+                             },
+                   "10091":  {
+                                 "title":  "Autocratic Protector Intro",
+                                 "description":  ""
+                             },
+                   "10092":  {
+                                 "title":  "Democratic Commissioner Intro",
+                                 "description":  ""
+                             },
+                   "10093":  {
+                                 "title":  "Full Tut Advisor",
+                                 "description":  ""
+                             },
+                   "10094":  {
+                                 "title":  "Generic Autocratic Intro",
+                                 "description":  ""
+                             },
+                   "10095":  {
+                                 "title":  "Generic Democratic Intro Female",
+                                 "description":  ""
+                             },
+                   "10096":  {
+                                 "title":  "Generic Democratic Intro Male",
+                                 "description":  ""
+                             },
+                   "10097":  {
+                                 "title":  "Generic Plutocratic Intro",
+                                 "description":  ""
+                             },
+                   "10098":  {
+                                 "title":  "Limited Tut Advisor",
+                                 "description":  ""
+                             },
+                   "10099":  {
+                                 "title":  "Materialist  First Spearker Intro",
+                                 "description":  ""
+                             },
+                   "10100":  {
+                                 "title":  "Materialist Chairman Intro",
+                                 "description":  ""
+                             },
+                   "10101":  {
+                                 "title":  "Materialist Chairwoman Intro",
+                                 "description":  ""
+                             },
+                   "10102":  {
+                                 "title":  "Materialist Intro Chancellor",
+                                 "description":  ""
+                             },
+                   "10103":  {
+                                 "title":  "Materialist Intro Director",
+                                 "description":  ""
+                             },
+                   "10104":  {
+                                 "title":  "Materialist Intro Overlord",
+                                 "description":  ""
+                             },
+                   "10105":  {
+                                 "title":  "Materialist Overseer Intro",
+                                 "description":  ""
+                             },
+                   "10106":  {
+                                 "title":  "Materialist Primarch Intro",
+                                 "description":  ""
+                             },
+                   "10107":  {
+                                 "title":  "Materialist Primus Intro",
+                                 "description":  ""
+                             },
+                   "10108":  {
+                                 "title":  "Militarist Clan Speaker Intro",
+                                 "description":  ""
+                             },
+                   "10109":  {
+                                 "title":  "Militarist Commissary Intro",
+                                 "description":  ""
+                             },
+                   "10110":  {
+                                 "title":  "Militarist Imperator Intro",
+                                 "description":  ""
+                             },
+                   "10111":  {
+                                 "title":  "Militarist Imperatrix Intro",
+                                 "description":  ""
+                             },
+                   "10112":  {
+                                 "title":  "Militarist Strategos Intro",
+                                 "description":  ""
+                             },
+                   "10113":  {
+                                 "title":  "Militarist Warlord Intro",
+                                 "description":  ""
+                             },
+                   "10114":  {
+                                 "title":  "Militarists Intro Archon",
+                                 "description":  ""
+                             },
+                   "10115":  {
+                                 "title":  "Militarists Intro Consul",
+                                 "description":  ""
+                             },
+                   "10116":  {
+                                 "title":  "Militarists Intro Grand Marshal",
+                                 "description":  ""
+                             },
+                   "10117":  {
+                                 "title":  "No Tut Advior",
+                                 "description":  ""
+                             },
+                   "10118":  {
+                                 "title":  "Pacifist Intro Coordinator",
+                                 "description":  ""
+                             },
+                   "10119":  {
+                                 "title":  "Pacifist Intro Majesty",
+                                 "description":  ""
+                             },
+                   "10120":  {
+                                 "title":  "Pacifist Intro Prime Minister",
+                                 "description":  ""
+                             },
+                   "10121":  {
+                                 "title":  "Pacifist Serene Protector Intro",
+                                 "description":  ""
+                             },
+                   "10122":  {
+                                 "title":  "Spiritualists Intro Holiness",
+                                 "description":  ""
+                             },
+                   "10123":  {
+                                 "title":  "Tut Build Colony Ship Intro",
+                                 "description":  ""
+                             },
+                   "10124":  {
+                                 "title":  "Tut Colony Ship Success",
+                                 "description":  ""
+                             },
+                   "10125":  {
+                                 "title":  "Tut Construction Intro",
+                                 "description":  ""
+                             },
+                   "10126":  {
+                                 "title":  "Tut Construction Success",
+                                 "description":  ""
+                             },
+                   "10127":  {
+                                 "title":  "Tut Establish Colony Intro",
+                                 "description":  ""
+                             },
+                   "10128":  {
+                                 "title":  "Tut Establish Colony Success",
+                                 "description":  ""
+                             },
+                   "10129":  {
+                                 "title":  "Tut Establish Sector Intro",
+                                 "description":  ""
+                             },
+                   "10130":  {
+                                 "title":  "Tut Establish Sector Success",
+                                 "description":  ""
+                             },
+                   "10131":  {
+                                 "title":  "Tut Frontier Station Intro",
+                                 "description":  ""
+                             },
+                   "10132":  {
+                                 "title":  "Tut Frontier Station Success",
+                                 "description":  ""
+                             },
+                   "10133":  {
+                                 "title":  "Tut Ftl Hyperlane Travel",
+                                 "description":  ""
+                             },
+                   "10134":  {
+                                 "title":  "Tut Ftl Warp Travel",
+                                 "description":  ""
+                             },
+                   "10135":  {
+                                 "title":  "Tut Ftl Wormhole Travel",
+                                 "description":  ""
+                             },
+                   "10136":  {
+                                 "title":  "Tut Full Tutorial Settings",
+                                 "description":  ""
+                             },
+                   "10137":  {
+                                 "title":  "Tut Increase Fleet Intro",
+                                 "description":  ""
+                             },
+                   "10138":  {
+                                 "title":  "Tut Increase Fleet Success",
+                                 "description":  ""
+                             },
+                   "10139":  {
+                                 "title":  "Tut Limited Tutorial Settings",
+                                 "description":  ""
+                             },
+                   "10140":  {
+                                 "title":  "Tut Mining Station Intro",
+                                 "description":  ""
+                             },
+                   "10141":  {
+                                 "title":  "Tut Mining Station Success",
+                                 "description":  ""
+                             },
+                   "10142":  {
+                                 "title":  "Tut Modify Species Intro",
+                                 "description":  ""
+                             },
+                   "10143":  {
+                                 "title":  "Tut Modify Species Success",
+                                 "description":  ""
+                             },
+                   "10144":  {
+                                 "title":  "Tut More Colonies Intro",
+                                 "description":  ""
+                             },
+                   "10145":  {
+                                 "title":  "Tut More Colonies Success",
+                                 "description":  ""
+                             },
+                   "10146":  {
+                                 "title":  "Tut Msg Adjacency Effect",
+                                 "description":  ""
+                             },
+                   "10147":  {
+                                 "title":  "Tut Msg Agreements",
+                                 "description":  ""
+                             },
+                   "10148":  {
+                                 "title":  "Tut Msg Alien Military Fleet",
+                                 "description":  ""
+                             },
+                   "10149":  {
+                                 "title":  "Tut Msg Anomaly Tracker",
+                                 "description":  ""
+                             },
+                   "10150":  {
+                                 "title":  "Tut Msg Archaeology View",
+                                 "description":  ""
+                             },
+                   "10151":  {
+                                 "title":  "Tut Msg Army View",
+                                 "description":  ""
+                             },
+                   "10152":  {
+                                 "title":  "Tut Msg Ascension Perk",
+                                 "description":  ""
+                             },
+                   "10153":  {
+                                 "title":  "Tut Msg Assign Asset",
+                                 "description":  ""
+                             },
+                   "10154":  {
+                                 "title":  "Tut Msg Become The Crisis",
+                                 "description":  ""
+                             },
+                   "10155":  {
+                                 "title":  "Tut Msg Become The Crisis Level",
+                                 "description":  ""
+                             },
+                   "10156":  {
+                                 "title":  "Tut Msg Budget",
+                                 "description":  ""
+                             },
+                   "10157":  {
+                                 "title":  "Tut Msg Building Spynetwork",
+                                 "description":  ""
+                             },
+                   "10158":  {
+                                 "title":  "Tut Msg Claims",
+                                 "description":  ""
+                             },
+                   "10159":  {
+                                 "title":  "Tut Msg Communications Protocol",
+                                 "description":  ""
+                             },
+                   "10160":  {
+                                 "title":  "Tut Msg Communications Unwilling",
+                                 "description":  ""
+                             },
+                   "10161":  {
+                                 "title":  "Tut Msg Construction Ships",
+                                 "description":  ""
+                             },
+                   "10162":  {
+                                 "title":  "Tut Msg Contacts Empires",
+                                 "description":  ""
+                             },
+                   "10163":  {
+                                 "title":  "Tut Msg Council",
+                                 "description":  ""
+                             },
+                   "10164":  {
+                                 "title":  "Tut Msg Create Sector",
+                                 "description":  ""
+                             },
+                   "10165":  {
+                                 "title":  "Tut Msg Demographics",
+                                 "description":  ""
+                             },
+                   "10166":  {
+                                 "title":  "Tut Msg Diplomacy",
+                                 "description":  ""
+                             },
+                   "10167":  {
+                                 "title":  "Tut Msg Diplomacy Configurable Terms",
+                                 "description":  ""
+                             },
+                   "10168":  {
+                                 "title":  "Tut Msg Edicts",
+                                 "description":  ""
+                             },
+                   "10169":  {
+                                 "title":  "Tut Msg Election",
+                                 "description":  ""
+                             },
+                   "10170":  {
+                                 "title":  "Tut Msg Empire Planets",
+                                 "description":  ""
+                             },
+                   "10171":  {
+                                 "title":  "Tut Msg Encounter Mercenary Enclave Info",
+                                 "description":  ""
+                             },
+                   "10172":  {
+                                 "title":  "Tut Msg Espionage",
+                                 "description":  ""
+                             },
+                   "10173":  {
+                                 "title":  "Tut Msg Expansion Planner",
+                                 "description":  ""
+                             },
+                   "10174":  {
+                                 "title":  "Tut Msg Factions",
+                                 "description":  ""
+                             },
+                   "10175":  {
+                                 "title":  "Tut Msg First Contact",
+                                 "description":  ""
+                             },
+                   "10176":  {
+                                 "title":  "Tut Msg First Contact Enclave",
+                                 "description":  ""
+                             },
+                   "10177":  {
+                                 "title":  "Tut Msg First Contact Mission",
+                                 "description":  ""
+                             },
+                   "10178":  {
+                                 "title":  "Tut Msg Fleet Conversion",
+                                 "description":  ""
+                             },
+                   "10179":  {
+                                 "title":  "Tut Msg Fleet Manager",
+                                 "description":  ""
+                             },
+                   "10180":  {
+                                 "title":  "Tut Msg Frontier Outpost",
+                                 "description":  ""
+                             },
+                   "10181":  {
+                                 "title":  "Tut Msg Frontier Planet",
+                                 "description":  ""
+                             },
+                   "10182":  {
+                                 "title":  "Tut Msg Galaxy Map",
+                                 "description":  ""
+                             },
+                   "10183":  {
+                                 "title":  "Tut Msg Goverment",
+                                 "description":  ""
+                             },
+                   "10184":  {
+                                 "title":  "Tut Msg Govermentview Decisions",
+                                 "description":  ""
+                             },
+                   "10185":  {
+                                 "title":  "Tut Msg Govermentview Market",
+                                 "description":  ""
+                             },
+                   "10186":  {
+                                 "title":  "Tut Msg Govermentview Slave Market",
+                                 "description":  ""
+                             },
+                   "10187":  {
+                                 "title":  "Tut Msg High Intel",
+                                 "description":  ""
+                             },
+                   "10188":  {
+                                 "title":  "Tut Msg Holdings",
+                                 "description":  ""
+                             },
+                   "10189":  {
+                                 "title":  "Tut Msg Holdings Screen",
+                                 "description":  ""
+                             },
+                   "10190":  {
+                                 "title":  "Tut Msg Hyper Relays",
+                                 "description":  ""
+                             },
+                   "10191":  {
+                                 "title":  "Tut Msg Leader Level Up",
+                                 "description":  ""
+                             },
+                   "10192":  {
+                                 "title":  "Tut Msg Leaders",
+                                 "description":  ""
+                             },
+                   "10193":  {
+                                 "title":  "Tut Msg Low Intel",
+                                 "description":  ""
+                             },
+                   "10194":  {
+                                 "title":  "Tut Msg Megastructure Construction",
+                                 "description":  ""
+                             },
+                   "10195":  {
+                                 "title":  "Tut Msg Megastructures Info",
+                                 "description":  ""
+                             },
+                   "10196":  {
+                                 "title":  "Tut Msg Megastructures Listview",
+                                 "description":  ""
+                             },
+                   "10197":  {
+                                 "title":  "Tut Msg Military Fleets",
+                                 "description":  ""
+                             },
+                   "10198":  {
+                                 "title":  "Tut Msg Military Station",
+                                 "description":  ""
+                             },
+                   "10199":  {
+                                 "title":  "Tut Msg Mining Station",
+                                 "description":  ""
+                             },
+                   "10200":  {
+                                 "title":  "Tut Msg Modify",
+                                 "description":  ""
+                             },
+                   "10201":  {
+                                 "title":  "Tut Msg Nudge View",
+                                 "description":  ""
+                             },
+                   "10202":  {
+                                 "title":  "Tut Msg Observation Post",
+                                 "description":  ""
+                             },
+                   "10203":  {
+                                 "title":  "Tut Msg Operations",
+                                 "description":  ""
+                             },
+                   "10204":  {
+                                 "title":  "Tut Msg Orbital Ring",
+                                 "description":  ""
+                             },
+                   "10205":  {
+                                 "title":  "Tut Msg Orbital Rings",
+                                 "description":  ""
+                             },
+                   "10206":  {
+                                 "title":  "Tut Msg Planet Summary",
+                                 "description":  ""
+                             },
+                   "10207":  {
+                                 "title":  "Tut Msg Planetview Corporate",
+                                 "description":  ""
+                             },
+                   "10208":  {
+                                 "title":  "Tut Msg Policies",
+                                 "description":  ""
+                             },
+                   "10209":  {
+                                 "title":  "Tut Msg Quantum Catapults",
+                                 "description":  ""
+                             },
+                   "10210":  {
+                                 "title":  "Tut Msg Research Station",
+                                 "description":  ""
+                             },
+                   "10211":  {
+                                 "title":  "Tut Msg Science Ships",
+                                 "description":  ""
+                             },
+                   "10212":  {
+                                 "title":  "Tut Msg Ship Designer",
+                                 "description":  ""
+                             },
+                   "10213":  {
+                                 "title":  "Tut Msg Situtation Log",
+                                 "description":  ""
+                             },
+                   "10214":  {
+                                 "title":  "Tut Msg Spaceport",
+                                 "description":  ""
+                             },
+                   "10215":  {
+                                 "title":  "Tut Msg Species",
+                                 "description":  ""
+                             },
+                   "10216":  {
+                                 "title":  "Tut Msg Species Rights",
+                                 "description":  ""
+                             },
+                   "10217":  {
+                                 "title":  "Tut Msg Strategic Resources",
+                                 "description":  ""
+                             },
+                   "10218":  {
+                                 "title":  "Tut Msg Subject Agreement Loyalty",
+                                 "description":  ""
+                             },
+                   "10219":  {
+                                 "title":  "Tut Msg Subject Agreements",
+                                 "description":  ""
+                             },
+                   "10220":  {
+                                 "title":  "Tut Msg Surface View",
+                                 "description":  ""
+                             },
+                   "10221":  {
+                                 "title":  "Tut Msg System View",
+                                 "description":  ""
+                             },
+                   "10222":  {
+                                 "title":  "Tut Msg Technology",
+                                 "description":  ""
+                             },
+                   "10223":  {
+                                 "title":  "Tut Msg Terraform",
+                                 "description":  ""
+                             },
+                   "10224":  {
+                                 "title":  "Tut Msg Terraforming Station",
+                                 "description":  ""
+                             },
+                   "10225":  {
+                                 "title":  "Tut Msg Trade View",
+                                 "description":  ""
+                             },
+                   "10226":  {
+                                 "title":  "Tut Msg Traditions",
+                                 "description":  ""
+                             },
+                   "10227":  {
+                                 "title":  "Tut Msg Transport Ships",
+                                 "description":  ""
+                             },
+                   "10228":  {
+                                 "title":  "Tut Msg Tutorial Empire Screen",
+                                 "description":  ""
+                             },
+                   "10229":  {
+                                 "title":  "Tut Msg Tutorial Empireview Planets",
+                                 "description":  ""
+                             },
+                   "10230":  {
+                                 "title":  "Tut Msg Tutorial Federation Envoys",
+                                 "description":  ""
+                             },
+                   "10231":  {
+                                 "title":  "Tut Msg Tutorial Federation Laws",
+                                 "description":  ""
+                             },
+                   "10232":  {
+                                 "title":  "Tut Msg Tutorial Federation Members",
+                                 "description":  ""
+                             },
+                   "10233":  {
+                                 "title":  "Tut Msg Tutorial Federation Navy",
+                                 "description":  ""
+                             },
+                   "10234":  {
+                                 "title":  "Tut Msg Tutorial Federation Type",
+                                 "description":  ""
+                             },
+                   "10235":  {
+                                 "title":  "Tut Msg Tutorial Federation View",
+                                 "description":  ""
+                             },
+                   "10236":  {
+                                 "title":  "Tut Msg Tutorial Galactic Com Council",
+                                 "description":  ""
+                             },
+                   "10237":  {
+                                 "title":  "Tut Msg Tutorial Galactic Com Envoys",
+                                 "description":  ""
+                             },
+                   "10238":  {
+                                 "title":  "Tut Msg Tutorial Galactic Com Resolutions",
+                                 "description":  ""
+                             },
+                   "10239":  {
+                                 "title":  "Tut Msg Tutorial Galactic Com Senate",
+                                 "description":  ""
+                             },
+                   "10240":  {
+                                 "title":  "Tut Msg Tutorial Galactic Com View",
+                                 "description":  ""
+                             },
+                   "10241":  {
+                                 "title":  "Tut Msg Tutorial Trade Screen",
+                                 "description":  ""
+                             },
+                   "10242":  {
+                                 "title":  "Tut Msg Tuturial Govermentview",
+                                 "description":  ""
+                             },
+                   "10243":  {
+                                 "title":  "Tut Msg Uplift",
+                                 "description":  ""
+                             },
+                   "10244":  {
+                                 "title":  "Tut Msg Victory Screen",
+                                 "description":  ""
+                             },
+                   "10245":  {
+                                 "title":  "Tut Msg War Goal",
+                                 "description":  ""
+                             },
+                   "10246":  {
+                                 "title":  "Tut Msg War Overview",
+                                 "description":  ""
+                             },
+                   "10247":  {
+                                 "title":  "Tut Msg Wormhole Stations",
+                                 "description":  ""
+                             },
+                   "10248":  {
+                                 "title":  "Tut New First Contact Intro",
+                                 "description":  ""
+                             },
+                   "10249":  {
+                                 "title":  "Tut New First Contact Monster Success",
+                                 "description":  ""
+                             },
+                   "10250":  {
+                                 "title":  "Tut New First Contact Other Party",
+                                 "description":  ""
+                             },
+                   "10251":  {
+                                 "title":  "Tut New First Contact Success",
+                                 "description":  ""
+                             },
+                   "10252":  {
+                                 "title":  "Tut No Tutorial Settings",
+                                 "description":  ""
+                             },
+                   "10253":  {
+                                 "title":  "Tut Observation Posts Intro",
+                                 "description":  ""
+                             },
+                   "10254":  {
+                                 "title":  "Tut Observation Posts Success",
+                                 "description":  ""
+                             },
+                   "10255":  {
+                                 "title":  "Tut Planetary Buildings Intro",
+                                 "description":  ""
+                             },
+                   "10256":  {
+                                 "title":  "Tut Planetary Buildings Success",
+                                 "description":  ""
+                             },
+                   "10257":  {
+                                 "title":  "Tut Pre Sapients Intro",
+                                 "description":  ""
+                             },
+                   "10258":  {
+                                 "title":  "Tut Pre Sapients Success",
+                                 "description":  ""
+                             },
+                   "10259":  {
+                                 "title":  "Tut Recruit Governor Intro",
+                                 "description":  ""
+                             },
+                   "10260":  {
+                                 "title":  "Tut Recruit Governor Success",
+                                 "description":  ""
+                             },
+                   "10261":  {
+                                 "title":  "Tut Recruit Scientist Intro",
+                                 "description":  ""
+                             },
+                   "10262":  {
+                                 "title":  "Tut Recruit Scientist Success",
+                                 "description":  ""
+                             },
+                   "10263":  {
+                                 "title":  "Tut Relics View",
+                                 "description":  ""
+                             },
+                   "10264":  {
+                                 "title":  "Tut Research Station Intro",
+                                 "description":  ""
+                             },
+                   "10265":  {
+                                 "title":  "Tut Research Station Success",
+                                 "description":  ""
+                             },
+                   "10266":  {
+                                 "title":  "Tut Resources Production Intro",
+                                 "description":  ""
+                             },
+                   "10267":  {
+                                 "title":  "Tut Resources Production Success",
+                                 "description":  ""
+                             },
+                   "10268":  {
+                                 "title":  "Tut Robot Pops Intro",
+                                 "description":  ""
+                             },
+                   "10269":  {
+                                 "title":  "Tut Robot Pops Success",
+                                 "description":  ""
+                             },
+                   "10270":  {
+                                 "title":  "Tut Science Ship Intro",
+                                 "description":  ""
+                             },
+                   "10271":  {
+                                 "title":  "Tut Science Ship Success",
+                                 "description":  ""
+                             },
+                   "10272":  {
+                                 "title":  "Tut Sector Governor Intro",
+                                 "description":  ""
+                             },
+                   "10273":  {
+                                 "title":  "Tut Sector Governor Success",
+                                 "description":  ""
+                             },
+                   "10274":  {
+                                 "title":  "Tut Ship Design Intro",
+                                 "description":  ""
+                             },
+                   "10275":  {
+                                 "title":  "Tut Ship Design Success",
+                                 "description":  ""
+                             },
+                   "10276":  {
+                                 "title":  "Tut Strategic Resources Early",
+                                 "description":  ""
+                             },
+                   "10277":  {
+                                 "title":  "Tut Strategic Resources Intro",
+                                 "description":  ""
+                             },
+                   "10278":  {
+                                 "title":  "Tut Strategic Resources Success",
+                                 "description":  ""
+                             },
+                   "10279":  {
+                                 "title":  "Tut Survey Intro",
+                                 "description":  ""
+                             },
+                   "10280":  {
+                                 "title":  "Tut Survey Success",
+                                 "description":  ""
+                             },
+                   "10281":  {
+                                 "title":  "Tut Survey System Success",
+                                 "description":  ""
+                             },
+                   "10282":  {
+                                 "title":  "Tut Suvey Systems Intro",
+                                 "description":  ""
+                             },
+                   "10283":  {
+                                 "title":  "Tut Technologies Intro",
+                                 "description":  ""
+                             },
+                   "10284":  {
+                                 "title":  "Tut Technologies Success",
+                                 "description":  ""
+                             },
+                   "10285":  {
+                                 "title":  "Tut Tile Blockers Intro",
+                                 "description":  ""
+                             },
+                   "10286":  {
+                                 "title":  "Tut Tile Blockers Success",
+                                 "description":  ""
+                             },
+                   "10287":  {
+                                 "title":  "Tut Uplift Reminder",
+                                 "description":  ""
+                             }
+               }
+}

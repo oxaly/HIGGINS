@@ -1,0 +1,2 @@
+l_{{ language }}:
+ {{ localization_key }}:0 "{{ display_name | string.replace '\"' '\\\"' }}"

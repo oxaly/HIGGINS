@@ -1,0 +1,64 @@
+{
+    "categories":  [
+                       {
+                           "key":  1011,
+                           "id":  "extended:astralplanes",
+                           "order":  1010
+                       },
+                       {
+                           "key":  1013,
+                           "id":  "extended:event",
+                           "order":  1050
+                       },
+                       {
+                           "key":  1014,
+                           "id":  "extended:firstcontact",
+                           "order":  1060
+                       },
+                       {
+                           "key":  1016,
+                           "id":  "extended:paragon",
+                           "order":  1140
+                       },
+                       {
+                           "key":  1017,
+                           "id":  "extended:respons",
+                           "order":  1170
+                       },
+                       {
+                           "key":  1018,
+                           "id":  "extended:tutorial",
+                           "order":  1180
+                       },
+                       {
+                           "key":  1001,
+                           "id":  "affair",
+                           "order":  10
+                       },
+                       {
+                           "key":  1002,
+                           "id":  "military",
+                           "order":  15
+                       },
+                       {
+                           "key":  1003,
+                           "id":  "civilian",
+                           "order":  20
+                       },
+                       {
+                           "key":  1004,
+                           "id":  "explore",
+                           "order":  30
+                       },
+                       {
+                           "key":  1005,
+                           "id":  "science",
+                           "order":  40
+                       },
+                       {
+                           "key":  1006,
+                           "id":  "other",
+                           "order":  50
+                       }
+                   ]
+}

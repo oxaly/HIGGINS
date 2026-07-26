@@ -1,0 +1,33 @@
+# Visual Studio / .NET build output
+.vs/
+**/bin/
+**/obj/
+TestResults/
+
+# Local SDK and generated release artifacts
+.dotnet-sdk/
+publish/
+dist/
+
+# Local backups and migration artifacts
+Backup/
+Backups/
+UpgradeLog.htm
+
+# User projects, imported media, generated mods, and logs
+*.advisorproject
+source_audio/
+source_image/
+project_cache/
+mod/
+UserData/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+*.pfx
+*.pvk
+*.snk

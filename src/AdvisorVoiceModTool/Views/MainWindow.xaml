@@ -1,0 +1,261 @@
+<Window x:Class="AdvisorVoiceModTool.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:AdvisorVoiceModTool.ViewModels"
+        Style="{StaticResource ThemedWindowStyle}"
+        Title="{Binding WindowTitle}" Width="1280" Height="800"
+        MinWidth="960" MinHeight="600" Closing="OnClosing" PreviewMouseDown="WindowPreviewMouseDown">
+ <Grid Background="{DynamicResource AppBackgroundBrush}">
+  <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <Border Grid.Row="0" Panel.ZIndex="10" Background="{DynamicResource SurfaceBrush}"
+          BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,0,1" Padding="6,3">
+   <Grid>
+    <StackPanel Orientation="Horizontal">
+     <Button Content="{DynamicResource L_New}" Command="{Binding NewCommand}"/>
+     <Button Content="{DynamicResource L_Open}" Command="{Binding OpenCommand}"/>
+     <Button Content="{DynamicResource L_Save}" Command="{Binding SaveCommand}"/>
+     <Button Content="{DynamicResource L_SaveAs}" Command="{Binding SaveAsCommand}"/>
+     <Border Width="1" Background="{DynamicResource BorderBrush}" Margin="7,3"/>
+     <Button Content="{DynamicResource L_ProjectSettings}" Command="{Binding SettingsCommand}"/>
+     <Button Content="{DynamicResource L_Validate}" Command="{Binding ValidateCommand}"/>
+     <Button Content="{DynamicResource L_Export}" Command="{Binding ExportCommand}" FontWeight="Bold"/>
+     <Border Width="1" Background="{DynamicResource BorderBrush}" Margin="7,3"/>
+     <Button Content="{DynamicResource L_ReloadCsv}" Command="{Binding LoadCatalogCommand}"/>
+    </StackPanel>
+    <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+     <Button Content="{DynamicResource L_Information}" Command="{Binding InformationCommand}"/>
+     <Button x:Name="LanguageButton" Content="{DynamicResource L_Language}" Click="LanguageButtonClick"/>
+     <Button x:Name="ThemeButton" Content="{DynamicResource L_Theme}" Click="ThemeButtonClick"/>
+    </StackPanel>
+   </Grid>
+  </Border>
+  <StatusBar Grid.Row="2" Background="{DynamicResource SurfaceBrush}"
+             BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,1,0,0">
+   <TextBlock Text="{Binding Status}" Foreground="{DynamicResource MutedTextBrush}"/>
+  </StatusBar>
+  <Grid Grid.Row="1" Margin="8">
+   <Grid.ColumnDefinitions>
+    <ColumnDefinition Width="22*" MinWidth="220" MaxWidth="360"/>
+    <ColumnDefinition Width="8"/>
+    <ColumnDefinition Width="59*" MinWidth="220"/>
+    <ColumnDefinition Width="8"/>
+    <ColumnDefinition Width="43*" MinWidth="430"/>
+   </Grid.ColumnDefinitions>
+   <Grid>
+    <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <Border Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}"
+            BorderThickness="1" CornerRadius="7" Padding="8">
+     <DockPanel>
+      <Grid DockPanel.Dock="Top" Margin="4,4,4,10">
+       <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+       <TextBlock Text="{DynamicResource L_Categories}" FontSize="17" FontWeight="Bold" Foreground="{DynamicResource TextBrush}" VerticalAlignment="Center"/>
+       <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+        <TextBlock Text="{DynamicResource L_ExtendedTracks}" Foreground="{DynamicResource TextBrush}" VerticalAlignment="Center"/>
+        <CheckBox Style="{StaticResource ToggleSwitchStyle}" IsChecked="{Binding ShowExtendedTracks}"
+                  Width="38" Margin="8,0,0,0" VerticalAlignment="Center"/>
+       </StackPanel>
+      </Grid>
+      <ListBox ItemsSource="{Binding VisibleCategories}" SelectedValuePath="Id" SelectedValue="{Binding SelectedCategory}"
+               Background="Transparent" Foreground="{DynamicResource TextBrush}" BorderThickness="0"
+               HorizontalContentAlignment="Stretch">
+       <ListBox.GroupStyle><GroupStyle><GroupStyle.HeaderTemplate><DataTemplate><TextBlock Text="{Binding Name}" FontSize="14" FontWeight="Bold" Foreground="{DynamicResource TextBrush}" Margin="6,9,4,3"/></DataTemplate></GroupStyle.HeaderTemplate></GroupStyle></ListBox.GroupStyle>
+       <ListBox.ItemTemplate><DataTemplate><Border Padding="6"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><TextBlock Text="{Binding Name}"/><TextBlock Grid.Column="1" Text="{Binding Count}" Foreground="{DynamicResource MutedTextBrush}" HorizontalAlignment="Right"/></Grid></Border></DataTemplate></ListBox.ItemTemplate>
+      </ListBox>
+     </DockPanel>
+    </Border>
+    <Border Grid.Row="1" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}"
+            BorderThickness="1" CornerRadius="7" Padding="8" Margin="0,6,0,0">
+     <StackPanel>
+      <TextBlock Text="{DynamicResource L_Thumbnail}" FontWeight="SemiBold" Foreground="{DynamicResource TextBrush}"/>
+      <Border Height="125" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6"
+              Margin="0,4,0,10" AllowDrop="True" Drop="ThumbnailDrop" Background="{DynamicResource SubtleSurfaceBrush}">
+       <Grid>
+        <TextBlock Text="{DynamicResource L_ThumbnailDrop}" Foreground="{DynamicResource MutedTextBrush}"
+                   HorizontalAlignment="Center" VerticalAlignment="Center">
+         <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><DataTrigger Binding="{Binding ThumbnailPreviewImage}" Value="{x:Null}"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
+        </TextBlock>
+        <Image Source="{Binding ThumbnailPreviewImage}" Stretch="Uniform" Margin="4"/>
+       </Grid>
+      </Border>
+      <TextBlock Text="{DynamicResource L_Icon}" FontWeight="SemiBold" Foreground="{DynamicResource TextBrush}"/>
+      <Border Height="82" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6"
+              Margin="0,4,0,2" AllowDrop="True" Drop="IconDrop" Background="{DynamicResource SubtleSurfaceBrush}">
+       <Grid>
+        <TextBlock Text="{DynamicResource L_ImageDrop}" Foreground="{DynamicResource MutedTextBrush}"
+                   HorizontalAlignment="Center" VerticalAlignment="Center">
+         <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><DataTrigger Binding="{Binding IconPreviewImage}" Value="{x:Null}"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
+        </TextBlock>
+        <Image Source="{Binding IconPreviewImage}" Width="64" Height="64" Stretch="Uniform"/>
+       </Grid>
+      </Border>
+     </StackPanel>
+    </Border>
+   </Grid>
+   <GridSplitter Grid.Column="1" HorizontalAlignment="Stretch" Background="Transparent"
+                 ResizeDirection="Columns" ResizeBehavior="PreviousAndNext"/>
+   <Border Grid.Column="2" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}"
+           BorderThickness="1" CornerRadius="7" Padding="8">
+    <DockPanel>
+     <Grid DockPanel.Dock="Top" Margin="4,4,4,10">
+      <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+      <TextBlock Text="{DynamicResource L_Tracks}" FontSize="17" FontWeight="Bold" Foreground="{DynamicResource TextBrush}" VerticalAlignment="Center"/>
+      <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+       <TextBlock Text="{DynamicResource L_UnassignedOnly}" Foreground="{DynamicResource TextBrush}" VerticalAlignment="Center"/>
+       <CheckBox Style="{StaticResource ToggleSwitchStyle}" IsChecked="{Binding ShowUnassignedOnly}"
+                 Width="38" Margin="8,0,0,0" VerticalAlignment="Center"/>
+      </StackPanel>
+     </Grid>
+     <ListBox ItemsSource="{Binding VisibleTracks}" SelectedItem="{Binding SelectedTrack}" Background="Transparent"
+              Foreground="{DynamicResource TextBrush}" BorderThickness="0" AllowDrop="True" Drop="TrackListDrop"
+              SelectionChanged="TrackSelectionChanged">
+      <ListBox.GroupStyle>
+       <GroupStyle>
+        <GroupStyle.ContainerStyle>
+         <Style TargetType="GroupItem">
+          <Setter Property="Template">
+           <Setter.Value>
+            <ControlTemplate>
+             <Expander Header="{Binding Name}" Foreground="{DynamicResource TextBrush}" IsExpanded="True" Margin="0,3" Background="Transparent">
+              <Expander.Template>
+               <ControlTemplate TargetType="Expander">
+                <StackPanel>
+                 <ToggleButton IsChecked="{Binding IsExpanded, RelativeSource={RelativeSource TemplatedParent}, Mode=TwoWay}"
+                               Foreground="{TemplateBinding Foreground}" Background="Transparent" BorderThickness="0"
+                               HorizontalContentAlignment="Left" FocusVisualStyle="{x:Null}">
+                  <ToggleButton.Template>
+                   <ControlTemplate TargetType="ToggleButton">
+                    <Border Background="Transparent" Padding="4,3">
+                     <ContentPresenter/>
+                    </Border>
+                   </ControlTemplate>
+                  </ToggleButton.Template>
+                  <StackPanel Orientation="Horizontal">
+                   <Grid Width="20" Height="20" VerticalAlignment="Center">
+                    <Path x:Name="ExpandGlyph" Data="M 1,1 L 6,6 L 11,1" Width="11" Height="6.5" Stretch="Fill"
+                          Stroke="{DynamicResource MutedTextBrush}" StrokeThickness="1.6"
+                          StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"
+                          HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                   </Grid>
+                   <ContentPresenter Content="{TemplateBinding Header}" VerticalAlignment="Center"/>
+                  </StackPanel>
+                 </ToggleButton>
+                 <ContentPresenter x:Name="ExpandedContent" ContentSource="Content" Visibility="Collapsed"/>
+                </StackPanel>
+                <ControlTemplate.Triggers>
+                 <Trigger Property="IsExpanded" Value="True">
+                  <Setter TargetName="ExpandGlyph" Property="Data" Value="M 1,6 L 6,1 L 11,6"/>
+                  <Setter TargetName="ExpandedContent" Property="Visibility" Value="Visible"/>
+                 </Trigger>
+                </ControlTemplate.Triggers>
+               </ControlTemplate>
+              </Expander.Template>
+              <ItemsPresenter/>
+             </Expander>
+            </ControlTemplate>
+           </Setter.Value>
+          </Setter>
+         </Style>
+        </GroupStyle.ContainerStyle>
+       </GroupStyle>
+      </ListBox.GroupStyle>
+      <ListBox.ItemTemplate>
+       <DataTemplate DataType="{x:Type vm:TrackViewModel}">
+        <Border BorderThickness="0" Padding="8"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><StackPanel><TextBlock Text="{Binding State}" FontSize="11" Foreground="{DynamicResource MutedTextBrush}"/><TextBlock Text="{Binding Title}" FontWeight="SemiBold" Foreground="{DynamicResource TextBrush}"/></StackPanel><TextBlock Grid.Column="1" Text="{Binding Count}" Foreground="{DynamicResource MutedTextBrush}" VerticalAlignment="Center"/></Grid></Border>
+       </DataTemplate>
+      </ListBox.ItemTemplate>
+     </ListBox>
+    </DockPanel>
+   </Border>
+   <GridSplitter Grid.Column="3" HorizontalAlignment="Stretch" Background="Transparent"
+                 ResizeDirection="Columns" ResizeBehavior="PreviousAndNext"/>
+   <Grid Grid.Column="4">
+    <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <Border Grid.Row="0" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}"
+            BorderThickness="1" CornerRadius="7" Padding="14" AllowDrop="{Binding SelectedTrack.CanAddVariant}" Drop="DetailDrop">
+     <ScrollViewer x:Name="DetailScrollViewer" VerticalScrollBarVisibility="Auto">
+      <StackPanel DataContext="{Binding SelectedTrack}">
+       <TextBlock Text="{Binding Title}" FontSize="22" FontWeight="Bold" Foreground="{DynamicResource TextBrush}"/>
+       <TextBlock Text="{Binding Description}" Foreground="{DynamicResource MutedTextBrush}" Margin="0,8,0,14"/>
+       <Grid>
+        <Grid.ColumnDefinitions><ColumnDefinition Width="92"/><ColumnDefinition/></Grid.ColumnDefinitions>
+        <Grid.RowDefinitions><RowDefinition/><RowDefinition/></Grid.RowDefinitions>
+        <TextBlock Text="{DynamicResource L_OutputName}"/><TextBlock Grid.Column="1" Text="{Binding Definition.OutputFilenameBase, StringFormat={}{0}_NN.wav}"/>
+        <TextBlock Grid.Row="1" Text="{Binding VariantCountLabel}"/><TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding Definition.MaxVariants}"/>
+       </Grid>
+       <Separator Margin="0,14" Background="{DynamicResource BorderBrush}"/>
+       <ItemsControl ItemsSource="{Binding Variants}">
+        <ItemsControl.ItemTemplate>
+         <DataTemplate>
+          <Border Background="{DynamicResource SubtleSurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="6" Padding="10" Margin="0,5">
+           <StackPanel>
+            <TextBlock Text="{Binding OriginalFileName}" FontWeight="SemiBold" Foreground="{DynamicResource TextBrush}"/>
+            <TextBlock Text="{Binding Metadata.Summary}" Foreground="{DynamicResource MutedTextBrush}" Margin="0,3,0,2"/>
+            <WrapPanel Margin="0,5,0,0">
+             <Button Content="{DynamicResource L_Play}" Style="{StaticResource PrimaryButtonStyle}" Command="{Binding DataContext.PlayCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}" CommandParameter="{Binding}"/>
+             <Button Content="{DynamicResource L_Stop}" Command="{Binding DataContext.StopCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}"/>
+             <Button Content="{DynamicResource L_Delete}" Command="{Binding DataContext.RemoveCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}" CommandParameter="{Binding}"/>
+             <Button Content="{DynamicResource L_MoveUp}" Command="{Binding DataContext.UpCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}" CommandParameter="{Binding}"/>
+             <Button Content="{DynamicResource L_MoveDown}" Command="{Binding DataContext.DownCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}" CommandParameter="{Binding}"/>
+            </WrapPanel>
+           </StackPanel>
+          </Border>
+         </DataTemplate>
+        </ItemsControl.ItemTemplate>
+       </ItemsControl>
+       <Button Content="{DynamicResource L_AddWav}" Command="{Binding AddCommand}" Padding="10" Margin="0,8" Background="{DynamicResource SubtleSurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1">
+        <Button.Style><Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}"><Setter Property="Visibility" Value="Visible"/><Style.Triggers><DataTrigger Binding="{Binding CanAddVariant}" Value="False"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Button.Style>
+       </Button>
+      </StackPanel>
+     </ScrollViewer>
+    </Border>
+    <Border Grid.Row="1" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}"
+            BorderThickness="1" CornerRadius="7" Padding="14" Margin="0,6,0,0">
+     <StackPanel>
+      <TextBlock Text="{DynamicResource L_ModAdvisorInfo}" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+      <Grid>
+       <Grid.ColumnDefinitions><ColumnDefinition Width="140"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+       <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+       <TextBlock Text="MOD ID" VerticalAlignment="Center"/>
+       <TextBox Grid.Column="1" Text="{Binding DataContext.ModId, RelativeSource={RelativeSource AncestorType=Window}, UpdateSourceTrigger=PropertyChanged}"/>
+       <TextBlock Grid.Row="1" Text="{DynamicResource L_ModDisplayName}" VerticalAlignment="Center"/>
+       <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding DataContext.ModDisplayName, RelativeSource={RelativeSource AncestorType=Window}, UpdateSourceTrigger=PropertyChanged}"/>
+       <TextBlock Grid.Row="2" Text="{DynamicResource L_ModVersion}" VerticalAlignment="Center"/>
+       <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding DataContext.ModVersion, RelativeSource={RelativeSource AncestorType=Window}, UpdateSourceTrigger=PropertyChanged}"/>
+       <TextBlock Grid.Row="3" Text="{DynamicResource L_GameVersion}" VerticalAlignment="Center"/>
+       <TextBox Grid.Row="3" Grid.Column="1" Text="{Binding DataContext.SupportedGameVersion, RelativeSource={RelativeSource AncestorType=Window}, UpdateSourceTrigger=PropertyChanged}"/>
+       <TextBlock Grid.Row="4" Grid.ColumnSpan="2" Text="{DynamicResource L_AdvisorName}" VerticalAlignment="Center" Margin="0,5,0,3"/>
+       <ComboBox x:Name="PrimaryLanguageComboBox" Grid.Row="5" Style="{StaticResource OutputLanguageComboBoxStyle}" SelectionChanged="PrimaryLanguageSelectionChanged"
+                 Height="26" MinHeight="26" Margin="0,0,8,0" VerticalContentAlignment="Center"/>
+       <Grid Grid.Row="5" Grid.Column="1">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <TextBox Height="26" VerticalAlignment="Center" IsEnabled="{Binding DataContext.PrimaryEnabled, RelativeSource={RelativeSource AncestorType=Window}}" Text="{Binding DataContext.PrimaryDisplayName, RelativeSource={RelativeSource AncestorType=Window}, UpdateSourceTrigger=PropertyChanged}"/>
+        <CheckBox Grid.Column="1" IsChecked="{Binding DataContext.PrimaryEnabled, RelativeSource={RelativeSource AncestorType=Window}}" Margin="10,0,0,0">
+         <CheckBox.Style><Style TargetType="CheckBox" BasedOn="{StaticResource OutputToggleSwitchStyle}"><Setter Property="Content" Value="{DynamicResource L_Disabled}"/><Style.Triggers><Trigger Property="IsChecked" Value="True"><Setter Property="Content" Value="{DynamicResource L_Output}"/></Trigger></Style.Triggers></Style></CheckBox.Style>
+        </CheckBox>
+       </Grid>
+       <ComboBox x:Name="SecondaryLanguageComboBox" Grid.Row="6" Style="{StaticResource OutputLanguageComboBoxStyle}" SelectionChanged="SecondaryLanguageSelectionChanged"
+                 Height="26" MinHeight="26" Margin="0,0,8,0" VerticalContentAlignment="Center"/>
+       <Grid Grid.Row="6" Grid.Column="1">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <TextBox Height="26" VerticalAlignment="Center" IsEnabled="{Binding DataContext.SecondaryEnabled, RelativeSource={RelativeSource AncestorType=Window}}" Text="{Binding DataContext.SecondaryDisplayName, RelativeSource={RelativeSource AncestorType=Window}, UpdateSourceTrigger=PropertyChanged}"/>
+        <CheckBox Grid.Column="1" IsChecked="{Binding DataContext.SecondaryEnabled, RelativeSource={RelativeSource AncestorType=Window}}" Margin="10,0,0,0">
+         <CheckBox.Style><Style TargetType="CheckBox" BasedOn="{StaticResource OutputToggleSwitchStyle}"><Setter Property="Content" Value="{DynamicResource L_Disabled}"/><Style.Triggers><Trigger Property="IsChecked" Value="True"><Setter Property="Content" Value="{DynamicResource L_Output}"/></Trigger></Style.Triggers></Style></CheckBox.Style>
+        </CheckBox>
+       </Grid>
+      </Grid>
+     </StackPanel>
+    </Border>
+   </Grid>
+  </Grid>
+ <Border Grid.Row="1" x:Name="ThemePanel" Panel.ZIndex="100" Visibility="Collapsed" HorizontalAlignment="Right" VerticalAlignment="Top"
+         Margin="0,8,8,0" Width="190" MaxHeight="560" Background="{DynamicResource SurfaceBrush}"
+         BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="7" Padding="5">
+  <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel x:Name="ThemeOptionsPanel"/></ScrollViewer>
+ </Border>
+ <Border Grid.Row="1" x:Name="LanguagePanel" Panel.ZIndex="101" Visibility="Collapsed" HorizontalAlignment="Right" VerticalAlignment="Top"
+         Margin="0,8,70,0" Width="140" Background="{DynamicResource SurfaceBrush}"
+         BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="7" Padding="5">
+  <StackPanel x:Name="LanguageOptionsPanel"/>
+ </Border>
+ </Grid>
+</Window>

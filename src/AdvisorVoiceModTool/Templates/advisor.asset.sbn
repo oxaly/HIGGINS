@@ -1,0 +1,41 @@
+soundgroup =
+{
+	name = {{ sound_group_id }}
+{{ for track in tracks }}{{ for audio in track.direct_override_files }}	soundoverride =
+	{
+		name = "{{ audio.asset_name }}"
+		file = "{{ audio.path }}"
+	}
+
+{{ end }}{{ end }}{{ if composite_tracks.size > 0 }}	soundeffectoverrides =
+	{
+{{ for track in composite_tracks }}		{{ track.sound_effect_override_name }} = {{ track.custom_effect_name }}
+{{ end }}	}
+
+	soundfileoverrides =
+	{
+{{ for track in composite_tracks }}{{ for audio in track.additional_files }}		{{ audio.asset_name }} = "{{ audio.path }}"
+{{ end }}{{ end }}	}
+{{ end }}}
+
+{{ for track in composite_tracks }}soundeffect =
+{
+	name = {{ track.custom_effect_name }}
+	sounds =
+	{
+{{ for audio in track.files }}		sound = {{ audio.asset_name }}
+{{ end }}	}
+	volume = {{ sound_effect_volume }}
+	max_audible = {{ max_audible }}
+	max_audible_behaviour = {{ max_audible_behaviour }}
+}
+
+{{ end }}{{ if composite_tracks.size > 0 }}category =
+{
+	name = "{{ voice_category_name }}"
+	soundeffects =
+	{
+{{ for track in composite_tracks }}		{{ track.custom_effect_name }}
+{{ end }}	}
+}
+{{ end }}

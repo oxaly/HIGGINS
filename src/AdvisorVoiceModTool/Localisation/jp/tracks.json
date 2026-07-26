@@ -1,0 +1,1154 @@
+{
+    "categories":  {
+                       "1001":  "国政",
+                       "1002":  "軍事",
+                       "1003":  "民間",
+                       "1004":  "探索",
+                       "1005":  "科学",
+                       "1006":  "その他",
+                       "1011":  "astralplanes",
+                       "1013":  "event",
+                       "1014":  "firstcontact",
+                       "1016":  "paragon",
+                       "1017":  "respons",
+                       "1018":  "tutorial"
+                   },
+    "tracks":  {
+                   "10001":  {
+                                 "title":  "サンプルボイス",
+                                 "description":  "ボイス選択時に再生される音声です。"
+                             },
+                   "10002":  {
+                                 "title":  "状況レポートを更新",
+                                 "description":  ""
+                             },
+                   "10003":  {
+                                 "title":  "評議会の方針が選択可能",
+                                 "description":  ""
+                             },
+                   "10004":  {
+                                 "title":  "評議会の方針を実行可能",
+                                 "description":  ""
+                             },
+                   "10005":  {
+                                 "title":  "他国との通信確立",
+                                 "description":  "宇宙生物を含むファーストコンタクトイベント完了時に再生されます。"
+                             },
+                   "10006":  {
+                                 "title":  "異星人の船と遭遇",
+                                 "description":  ""
+                             },
+                   "10007":  {
+                                 "title":  "アノマリーを発見",
+                                 "description":  ""
+                             },
+                   "10008":  {
+                                 "title":  "宇宙生物と遭遇",
+                                 "description":  ""
+                             },
+                   "10009":  {
+                                 "title":  "星系の調査を完了",
+                                 "description":  ""
+                             },
+                   "10010":  {
+                                 "title":  "不明な物体を発見",
+                                 "description":  ""
+                             },
+                   "10011":  {
+                                 "title":  "デブリの分析を完了",
+                                 "description":  ""
+                             },
+                   "10012":  {
+                                 "title":  "準知的生命体の知性化を完了",
+                                 "description":  ""
+                             },
+                   "10013":  {
+                                 "title":  "原始文明の啓蒙を完了",
+                                 "description":  ""
+                             },
+                   "10014":  {
+                                 "title":  "研究完了",
+                                 "description":  ""
+                             },
+                   "10015":  {
+                                 "title":  "スペシャルプロジェクト完了",
+                                 "description":  ""
+                             },
+                   "10016":  {
+                                 "title":  "種族改変完了",
+                                 "description":  ""
+                             },
+                   "10017":  {
+                                 "title":  "障害物を除去",
+                                 "description":  "植民地の障害物を除去した時に再生されます。"
+                             },
+                   "10018":  {
+                                 "title":  "建造物が破壊された",
+                                 "description":  "爆撃などで植民地の建造物が破壊されたときに再生されます。"
+                             },
+                   "10019":  {
+                                 "title":  "入植開始",
+                                 "description":  ""
+                             },
+                   "10020":  {
+                                 "title":  "入植完了",
+                                 "description":  ""
+                             },
+                   "10021":  {
+                                 "title":  "反乱発生",
+                                 "description":  "植民地の反乱が発生した時に再生されます。"
+                             },
+                   "10022":  {
+                                 "title":  "建設完了",
+                                 "description":  "採掘/研究ステーション等の建設時に再生されます。"
+                             },
+                   "10023":  {
+                                 "title":  "艦船のアップグレードを完了",
+                                 "description":  ""
+                             },
+                   "10024":  {
+                                 "title":  "他国が連邦を結成",
+                                 "description":  "自国が含まれない連邦の結成時に再生されます。"
+                             },
+                   "10025":  {
+                                 "title":  "敵国が宣戦布告",
+                                 "description":  "敵国に宣戦布告された時に再生されます。"
+                             },
+                   "10026":  {
+                                 "title":  "連邦結成",
+                                 "description":  "自国が連邦を結成した時に再生されます。"
+                             },
+                   "10027":  {
+                                 "title":  "戦争発生",
+                                 "description":  "他国同士が宣戦布告したときに再生されます。"
+                             },
+                   "10028":  {
+                                 "title":  "通信受信",
+                                 "description":  "他国から通信が来た時に再生されます。"
+                             },
+                   "10029":  {
+                                 "title":  "自国が宣戦布告",
+                                 "description":  "自国が宣戦布告した時に再生されます。"
+                             },
+                   "10030":  {
+                                 "title":  "異星人の星系基地と戦闘",
+                                 "description":  "非常に稀、条件不明。敵対していない基地を攻撃する場合？"
+                             },
+                   "10031":  {
+                                 "title":  "コロニー船が攻撃されている",
+                                 "description":  ""
+                             },
+                   "10032":  {
+                                 "title":  "建設船が攻撃されている",
+                                 "description":  ""
+                             },
+                   "10033":  {
+                                 "title":  "敵艦隊から退避",
+                                 "description":  "非戦闘船が敵対的な艦船から退避する時に再生されます。"
+                             },
+                   "10034":  {
+                                 "title":  "艦隊を検出",
+                                 "description":  ""
+                             },
+                   "10035":  {
+                                 "title":  "敵艦隊を検出",
+                                 "description":  ""
+                             },
+                   "10036":  {
+                                 "title":  "敵艦隊と交戦",
+                                 "description":  ""
+                             },
+                   "10037":  {
+                                 "title":  "敵星系基地と交戦",
+                                 "description":  "非常に一般的。"
+                             },
+                   "10038":  {
+                                 "title":  "調査船が攻撃されている",
+                                 "description":  ""
+                             },
+                   "10039":  {
+                                 "title":  "星系基地が攻撃されている",
+                                 "description":  "一般的。「ステーションが……」との使い分け不明。"
+                             },
+                   "10040":  {
+                                 "title":  "ステーションが攻撃されている",
+                                 "description":  "一般的。「星系基地が……」との使い分け不明。"
+                             },
+                   "10041":  {
+                                 "title":  "敵地上軍を撃退",
+                                 "description":  ""
+                             },
+                   "10042":  {
+                                 "title":  "敵地上軍が降下",
+                                 "description":  "防衛側で地上戦が開始された時に再生されます。"
+                             },
+                   "10043":  {
+                                 "title":  "植民地が占領された",
+                                 "description":  "敵地上軍に植民地が占領された時に再生されます。"
+                             },
+                   "10044":  {
+                                 "title":  "植民地の占領に失敗",
+                                 "description":  "地上軍が敵植民地の占領に失敗した時に再生されます。"
+                             },
+                   "10045":  {
+                                 "title":  "地上軍が降下",
+                                 "description":  "侵攻側で地上戦を開始した時に再生されます。"
+                             },
+                   "10046":  {
+                                 "title":  "植民地を占領",
+                                 "description":  "侵攻側で地上戦に勝利した時に再生されます。"
+                             },
+                   "10047":  {
+                                 "title":  "コロニー船が撃沈された",
+                                 "description":  ""
+                             },
+                   "10048":  {
+                                 "title":  "建設船が撃沈された",
+                                 "description":  ""
+                             },
+                   "10049":  {
+                                 "title":  "艦隊が壊滅した",
+                                 "description":  ""
+                             },
+                   "10050":  {
+                                 "title":  "開拓前哨地が破壊された",
+                                 "description":  "おそらく既に使われていない。"
+                             },
+                   "10051":  {
+                                 "title":  "軍事ステーションが破壊された",
+                                 "description":  "一般的。「星系基地が……」との使い分け不明。"
+                             },
+                   "10052":  {
+                                 "title":  "採掘ステーションが破壊された",
+                                 "description":  ""
+                             },
+                   "10053":  {
+                                 "title":  "観測拠点が破壊された",
+                                 "description":  ""
+                             },
+                   "10054":  {
+                                 "title":  "研究ステーションが破壊された",
+                                 "description":  ""
+                             },
+                   "10055":  {
+                                 "title":  "調査船が撃沈された",
+                                 "description":  ""
+                             },
+                   "10056":  {
+                                 "title":  "星系基地が陥落した",
+                                 "description":  ""
+                             },
+                   "10057":  {
+                                 "title":  "ワームホールステーション喪失",
+                                 "description":  "おそらく既に使われていない。"
+                             },
+                   "10058":  {
+                                 "title":  "tut_evil_vir_amoebas",
+                                 "description":  ""
+                             },
+                   "10059":  {
+                                 "title":  "tut_evil_vir_asistance_shut_down",
+                                 "description":  ""
+                             },
+                   "10060":  {
+                                 "title":  "tut_evil_vir_assistance_mode_on",
+                                 "description":  ""
+                             },
+                   "10061":  {
+                                 "title":  "tut_evil_vir_dwam",
+                                 "description":  ""
+                             },
+                   "10062":  {
+                                 "title":  "tut_evil_vir_error",
+                                 "description":  ""
+                             },
+                   "10063":  {
+                                 "title":  "tut_evil_vir_error_assistance_mode_off",
+                                 "description":  ""
+                             },
+                   "10064":  {
+                                 "title":  "tut_evil_vir_greeting",
+                                 "description":  ""
+                             },
+                   "10065":  {
+                                 "title":  "tut_msg_astral_action_screen",
+                                 "description":  ""
+                             },
+                   "10066":  {
+                                 "title":  "tut_msg_astral_rift_window",
+                                 "description":  ""
+                             },
+                   "10067":  {
+                                 "title":  "tut_msg_astral_thread_discovered",
+                                 "description":  ""
+                             },
+                   "10068":  {
+                                 "title":  "tut_msg_science_ship_symbol",
+                                 "description":  ""
+                             },
+                   "10069":  {
+                                 "title":  "tut_msg_unpause_galaxy_map",
+                                 "description":  ""
+                             },
+                   "10072":  {
+                                 "title":  "event_fallen_empire_advisor",
+                                 "description":  ""
+                             },
+                   "10073":  {
+                                 "title":  "event_first_colony_advisor",
+                                 "description":  ""
+                             },
+                   "10074":  {
+                                 "title":  "event_first_contact_neutral_advisor",
+                                 "description":  ""
+                             },
+                   "10075":  {
+                                 "title":  "event_first_contact_xenophile_advisor",
+                                 "description":  ""
+                             },
+                   "10076":  {
+                                 "title":  "event_first_contact_xenophobe_advisor",
+                                 "description":  ""
+                             },
+                   "10077":  {
+                                 "title":  "event_first_discovery_advisor",
+                                 "description":  ""
+                             },
+                   "10078":  {
+                                 "title":  "event_negative_income_advisor",
+                                 "description":  ""
+                             },
+                   "10079":  {
+                                 "title":  "event_potential_colony_advisor",
+                                 "description":  ""
+                             },
+                   "10080":  {
+                                 "title":  "event_surverying_advisor",
+                                 "description":  ""
+                             },
+                   "10081":  {
+                                 "title":  "advisor_tutorial_firstcontact_cloaking_generators",
+                                 "description":  ""
+                             },
+                   "10082":  {
+                                 "title":  "advisor_tutorial_firstcontact_detection_arrays",
+                                 "description":  ""
+                             },
+                   "10083":  {
+                                 "title":  "advisor_tutorial_firstcontact_diplomacy",
+                                 "description":  ""
+                             },
+                   "10084":  {
+                                 "title":  "advisor_tutorial_firstcontact_observation_post",
+                                 "description":  ""
+                             },
+                   "10085":  {
+                                 "title":  "advisor_tutorial_firstcontact_preftl_society_discovered",
+                                 "description":  ""
+                             },
+                   "10087":  {
+                                 "title":  "advisor_tutorial_legendary_leader",
+                                 "description":  ""
+                             },
+                   "10088":  {
+                                 "title":  "advisor_tutorial_planetary_governor",
+                                 "description":  ""
+                             },
+                   "10089":  {
+                                 "title":  "advisor_clicking_respons",
+                                 "description":  ""
+                             },
+                   "10090":  {
+                                 "title":  "autocratic_exceutor_intro",
+                                 "description":  ""
+                             },
+                   "10091":  {
+                                 "title":  "autocratic_protector_intro",
+                                 "description":  ""
+                             },
+                   "10092":  {
+                                 "title":  "democratic_commissioner_intro",
+                                 "description":  ""
+                             },
+                   "10093":  {
+                                 "title":  "full_tut_advisor",
+                                 "description":  ""
+                             },
+                   "10094":  {
+                                 "title":  "generic_autocratic_intro",
+                                 "description":  ""
+                             },
+                   "10095":  {
+                                 "title":  "generic_democratic_intro_female",
+                                 "description":  ""
+                             },
+                   "10096":  {
+                                 "title":  "generic_democratic_intro_male",
+                                 "description":  ""
+                             },
+                   "10097":  {
+                                 "title":  "generic_plutocratic_intro",
+                                 "description":  ""
+                             },
+                   "10098":  {
+                                 "title":  "limited_tut_advisor",
+                                 "description":  ""
+                             },
+                   "10099":  {
+                                 "title":  "materialist__first_spearker_intro",
+                                 "description":  ""
+                             },
+                   "10100":  {
+                                 "title":  "materialist_chairman_intro",
+                                 "description":  ""
+                             },
+                   "10101":  {
+                                 "title":  "materialist_chairwoman_intro",
+                                 "description":  ""
+                             },
+                   "10102":  {
+                                 "title":  "materialist_intro_chancellor",
+                                 "description":  ""
+                             },
+                   "10103":  {
+                                 "title":  "materialist_intro_director",
+                                 "description":  ""
+                             },
+                   "10104":  {
+                                 "title":  "materialist_intro_overlord",
+                                 "description":  ""
+                             },
+                   "10105":  {
+                                 "title":  "materialist_overseer_intro",
+                                 "description":  ""
+                             },
+                   "10106":  {
+                                 "title":  "materialist_primarch_intro",
+                                 "description":  ""
+                             },
+                   "10107":  {
+                                 "title":  "materialist_primus_intro",
+                                 "description":  ""
+                             },
+                   "10108":  {
+                                 "title":  "militarist_clan_speaker_intro",
+                                 "description":  ""
+                             },
+                   "10109":  {
+                                 "title":  "militarist_commissary_intro",
+                                 "description":  ""
+                             },
+                   "10110":  {
+                                 "title":  "militarist_imperator_intro",
+                                 "description":  ""
+                             },
+                   "10111":  {
+                                 "title":  "militarist_imperatrix_intro",
+                                 "description":  ""
+                             },
+                   "10112":  {
+                                 "title":  "militarist_strategos_intro",
+                                 "description":  ""
+                             },
+                   "10113":  {
+                                 "title":  "militarist_warlord_intro",
+                                 "description":  ""
+                             },
+                   "10114":  {
+                                 "title":  "militarists_intro_archon",
+                                 "description":  ""
+                             },
+                   "10115":  {
+                                 "title":  "militarists_intro_consul",
+                                 "description":  ""
+                             },
+                   "10116":  {
+                                 "title":  "militarists_intro_grand_marshal",
+                                 "description":  ""
+                             },
+                   "10117":  {
+                                 "title":  "no_tut_advior",
+                                 "description":  ""
+                             },
+                   "10118":  {
+                                 "title":  "pacifist_intro_coordinator",
+                                 "description":  ""
+                             },
+                   "10119":  {
+                                 "title":  "pacifist_intro_majesty",
+                                 "description":  ""
+                             },
+                   "10120":  {
+                                 "title":  "pacifist_intro_prime_minister",
+                                 "description":  ""
+                             },
+                   "10121":  {
+                                 "title":  "pacifist_serene_protector_intro",
+                                 "description":  ""
+                             },
+                   "10122":  {
+                                 "title":  "spiritualists_intro_holiness",
+                                 "description":  ""
+                             },
+                   "10123":  {
+                                 "title":  "tut_build_colony_ship_intro",
+                                 "description":  ""
+                             },
+                   "10124":  {
+                                 "title":  "tut_colony_ship_success",
+                                 "description":  ""
+                             },
+                   "10125":  {
+                                 "title":  "tut_construction_intro",
+                                 "description":  ""
+                             },
+                   "10126":  {
+                                 "title":  "tut_construction_success",
+                                 "description":  ""
+                             },
+                   "10127":  {
+                                 "title":  "tut_establish_colony_intro",
+                                 "description":  ""
+                             },
+                   "10128":  {
+                                 "title":  "tut_establish_colony_success",
+                                 "description":  ""
+                             },
+                   "10129":  {
+                                 "title":  "tut_establish_sector_intro",
+                                 "description":  ""
+                             },
+                   "10130":  {
+                                 "title":  "tut_establish_sector_success",
+                                 "description":  ""
+                             },
+                   "10131":  {
+                                 "title":  "tut_frontier_station_intro",
+                                 "description":  ""
+                             },
+                   "10132":  {
+                                 "title":  "tut_frontier_station_success",
+                                 "description":  ""
+                             },
+                   "10133":  {
+                                 "title":  "tut_ftl_hyperlane_travel",
+                                 "description":  ""
+                             },
+                   "10134":  {
+                                 "title":  "tut_ftl_warp_travel",
+                                 "description":  ""
+                             },
+                   "10135":  {
+                                 "title":  "tut_ftl_wormhole_travel",
+                                 "description":  ""
+                             },
+                   "10136":  {
+                                 "title":  "tut_full_tutorial_settings",
+                                 "description":  ""
+                             },
+                   "10137":  {
+                                 "title":  "tut_increase_fleet_intro",
+                                 "description":  ""
+                             },
+                   "10138":  {
+                                 "title":  "tut_increase_fleet_success",
+                                 "description":  ""
+                             },
+                   "10139":  {
+                                 "title":  "tut_limited_tutorial_settings",
+                                 "description":  ""
+                             },
+                   "10140":  {
+                                 "title":  "tut_mining_station_intro",
+                                 "description":  ""
+                             },
+                   "10141":  {
+                                 "title":  "tut_mining_station_success",
+                                 "description":  ""
+                             },
+                   "10142":  {
+                                 "title":  "tut_modify_species_intro",
+                                 "description":  ""
+                             },
+                   "10143":  {
+                                 "title":  "tut_modify_species_success",
+                                 "description":  ""
+                             },
+                   "10144":  {
+                                 "title":  "tut_more_colonies_intro",
+                                 "description":  ""
+                             },
+                   "10145":  {
+                                 "title":  "tut_more_colonies_success",
+                                 "description":  ""
+                             },
+                   "10146":  {
+                                 "title":  "tut_msg_adjacency_effect",
+                                 "description":  ""
+                             },
+                   "10147":  {
+                                 "title":  "tut_msg_agreements",
+                                 "description":  ""
+                             },
+                   "10148":  {
+                                 "title":  "tut_msg_alien_military_fleet",
+                                 "description":  ""
+                             },
+                   "10149":  {
+                                 "title":  "tut_msg_anomaly_tracker",
+                                 "description":  ""
+                             },
+                   "10150":  {
+                                 "title":  "tut_msg_archaeology_view",
+                                 "description":  ""
+                             },
+                   "10151":  {
+                                 "title":  "tut_msg_army_view",
+                                 "description":  ""
+                             },
+                   "10152":  {
+                                 "title":  "tut_msg_ascension_perk",
+                                 "description":  ""
+                             },
+                   "10153":  {
+                                 "title":  "tut_msg_assign_asset",
+                                 "description":  ""
+                             },
+                   "10154":  {
+                                 "title":  "tut_msg_become_the_crisis",
+                                 "description":  ""
+                             },
+                   "10155":  {
+                                 "title":  "tut_msg_become_the_crisis_level",
+                                 "description":  ""
+                             },
+                   "10156":  {
+                                 "title":  "tut_msg_budget",
+                                 "description":  ""
+                             },
+                   "10157":  {
+                                 "title":  "tut_msg_building_spynetwork",
+                                 "description":  ""
+                             },
+                   "10158":  {
+                                 "title":  "tut_msg_claims",
+                                 "description":  ""
+                             },
+                   "10159":  {
+                                 "title":  "tut_msg_communications_protocol",
+                                 "description":  ""
+                             },
+                   "10160":  {
+                                 "title":  "tut_msg_communications_unwilling",
+                                 "description":  ""
+                             },
+                   "10161":  {
+                                 "title":  "tut_msg_construction_ships",
+                                 "description":  ""
+                             },
+                   "10162":  {
+                                 "title":  "tut_msg_contacts_empires",
+                                 "description":  ""
+                             },
+                   "10163":  {
+                                 "title":  "tut_msg_council",
+                                 "description":  ""
+                             },
+                   "10164":  {
+                                 "title":  "tut_msg_create_sector",
+                                 "description":  ""
+                             },
+                   "10165":  {
+                                 "title":  "tut_msg_demographics",
+                                 "description":  ""
+                             },
+                   "10166":  {
+                                 "title":  "tut_msg_diplomacy",
+                                 "description":  ""
+                             },
+                   "10167":  {
+                                 "title":  "tut_msg_diplomacy_configurable_terms",
+                                 "description":  ""
+                             },
+                   "10168":  {
+                                 "title":  "tut_msg_edicts",
+                                 "description":  ""
+                             },
+                   "10169":  {
+                                 "title":  "tut_msg_election",
+                                 "description":  ""
+                             },
+                   "10170":  {
+                                 "title":  "tut_msg_empire_planets",
+                                 "description":  ""
+                             },
+                   "10171":  {
+                                 "title":  "tut_msg_encounter_mercenary_enclave_info",
+                                 "description":  ""
+                             },
+                   "10172":  {
+                                 "title":  "tut_msg_espionage",
+                                 "description":  ""
+                             },
+                   "10173":  {
+                                 "title":  "tut_msg_expansion_planner",
+                                 "description":  ""
+                             },
+                   "10174":  {
+                                 "title":  "tut_msg_factions",
+                                 "description":  ""
+                             },
+                   "10175":  {
+                                 "title":  "tut_msg_first_contact",
+                                 "description":  ""
+                             },
+                   "10176":  {
+                                 "title":  "tut_msg_first_contact_enclave",
+                                 "description":  ""
+                             },
+                   "10177":  {
+                                 "title":  "tut_msg_first_contact_mission",
+                                 "description":  ""
+                             },
+                   "10178":  {
+                                 "title":  "tut_msg_fleet_conversion",
+                                 "description":  ""
+                             },
+                   "10179":  {
+                                 "title":  "tut_msg_fleet_manager",
+                                 "description":  ""
+                             },
+                   "10180":  {
+                                 "title":  "tut_msg_frontier_outpost",
+                                 "description":  ""
+                             },
+                   "10181":  {
+                                 "title":  "tut_msg_frontier_planet",
+                                 "description":  ""
+                             },
+                   "10182":  {
+                                 "title":  "tut_msg_galaxy_map",
+                                 "description":  ""
+                             },
+                   "10183":  {
+                                 "title":  "tut_msg_goverment",
+                                 "description":  ""
+                             },
+                   "10184":  {
+                                 "title":  "tut_msg_govermentview_decisions",
+                                 "description":  ""
+                             },
+                   "10185":  {
+                                 "title":  "tut_msg_govermentview_market",
+                                 "description":  ""
+                             },
+                   "10186":  {
+                                 "title":  "tut_msg_govermentview_slave_market",
+                                 "description":  ""
+                             },
+                   "10187":  {
+                                 "title":  "tut_msg_high_intel",
+                                 "description":  ""
+                             },
+                   "10188":  {
+                                 "title":  "tut_msg_holdings",
+                                 "description":  ""
+                             },
+                   "10189":  {
+                                 "title":  "tut_msg_holdings_screen",
+                                 "description":  ""
+                             },
+                   "10190":  {
+                                 "title":  "tut_msg_hyper_relays",
+                                 "description":  ""
+                             },
+                   "10191":  {
+                                 "title":  "tut_msg_leader_level_up",
+                                 "description":  ""
+                             },
+                   "10192":  {
+                                 "title":  "tut_msg_leaders",
+                                 "description":  ""
+                             },
+                   "10193":  {
+                                 "title":  "tut_msg_low_intel",
+                                 "description":  ""
+                             },
+                   "10194":  {
+                                 "title":  "tut_msg_megastructure_construction",
+                                 "description":  ""
+                             },
+                   "10195":  {
+                                 "title":  "tut_msg_megastructures_info",
+                                 "description":  ""
+                             },
+                   "10196":  {
+                                 "title":  "tut_msg_megastructures_listview",
+                                 "description":  ""
+                             },
+                   "10197":  {
+                                 "title":  "tut_msg_military_fleets",
+                                 "description":  ""
+                             },
+                   "10198":  {
+                                 "title":  "tut_msg_military_station",
+                                 "description":  ""
+                             },
+                   "10199":  {
+                                 "title":  "tut_msg_mining_station",
+                                 "description":  ""
+                             },
+                   "10200":  {
+                                 "title":  "tut_msg_modify",
+                                 "description":  ""
+                             },
+                   "10201":  {
+                                 "title":  "tut_msg_nudge_view",
+                                 "description":  ""
+                             },
+                   "10202":  {
+                                 "title":  "tut_msg_observation_post",
+                                 "description":  ""
+                             },
+                   "10203":  {
+                                 "title":  "tut_msg_operations",
+                                 "description":  ""
+                             },
+                   "10204":  {
+                                 "title":  "tut_msg_orbital_ring",
+                                 "description":  ""
+                             },
+                   "10205":  {
+                                 "title":  "tut_msg_orbital_rings",
+                                 "description":  ""
+                             },
+                   "10206":  {
+                                 "title":  "tut_msg_planet_summary",
+                                 "description":  ""
+                             },
+                   "10207":  {
+                                 "title":  "tut_msg_planetview_corporate",
+                                 "description":  ""
+                             },
+                   "10208":  {
+                                 "title":  "tut_msg_policies",
+                                 "description":  ""
+                             },
+                   "10209":  {
+                                 "title":  "tut_msg_quantum_catapults",
+                                 "description":  ""
+                             },
+                   "10210":  {
+                                 "title":  "tut_msg_research_station",
+                                 "description":  ""
+                             },
+                   "10211":  {
+                                 "title":  "tut_msg_science_ships",
+                                 "description":  ""
+                             },
+                   "10212":  {
+                                 "title":  "tut_msg_ship_designer",
+                                 "description":  ""
+                             },
+                   "10213":  {
+                                 "title":  "tut_msg_situtation_log",
+                                 "description":  ""
+                             },
+                   "10214":  {
+                                 "title":  "tut_msg_spaceport",
+                                 "description":  ""
+                             },
+                   "10215":  {
+                                 "title":  "tut_msg_species",
+                                 "description":  ""
+                             },
+                   "10216":  {
+                                 "title":  "tut_msg_species_rights",
+                                 "description":  ""
+                             },
+                   "10217":  {
+                                 "title":  "tut_msg_strategic_resources",
+                                 "description":  ""
+                             },
+                   "10218":  {
+                                 "title":  "tut_msg_subject_agreement_loyalty",
+                                 "description":  ""
+                             },
+                   "10219":  {
+                                 "title":  "tut_msg_subject_agreements",
+                                 "description":  ""
+                             },
+                   "10220":  {
+                                 "title":  "tut_msg_surface_view",
+                                 "description":  ""
+                             },
+                   "10221":  {
+                                 "title":  "tut_msg_system_view",
+                                 "description":  ""
+                             },
+                   "10222":  {
+                                 "title":  "tut_msg_technology",
+                                 "description":  ""
+                             },
+                   "10223":  {
+                                 "title":  "tut_msg_terraform",
+                                 "description":  ""
+                             },
+                   "10224":  {
+                                 "title":  "tut_msg_terraforming_station",
+                                 "description":  ""
+                             },
+                   "10225":  {
+                                 "title":  "tut_msg_trade_view",
+                                 "description":  ""
+                             },
+                   "10226":  {
+                                 "title":  "tut_msg_traditions",
+                                 "description":  ""
+                             },
+                   "10227":  {
+                                 "title":  "tut_msg_transport_ships",
+                                 "description":  ""
+                             },
+                   "10228":  {
+                                 "title":  "tut_msg_tutorial_empire_screen",
+                                 "description":  ""
+                             },
+                   "10229":  {
+                                 "title":  "tut_msg_tutorial_empireview_planets",
+                                 "description":  ""
+                             },
+                   "10230":  {
+                                 "title":  "tut_msg_tutorial_federation_envoys",
+                                 "description":  ""
+                             },
+                   "10231":  {
+                                 "title":  "tut_msg_tutorial_federation_laws",
+                                 "description":  ""
+                             },
+                   "10232":  {
+                                 "title":  "tut_msg_tutorial_federation_members",
+                                 "description":  ""
+                             },
+                   "10233":  {
+                                 "title":  "tut_msg_tutorial_federation_navy",
+                                 "description":  ""
+                             },
+                   "10234":  {
+                                 "title":  "tut_msg_tutorial_federation_type",
+                                 "description":  ""
+                             },
+                   "10235":  {
+                                 "title":  "tut_msg_tutorial_federation_view",
+                                 "description":  ""
+                             },
+                   "10236":  {
+                                 "title":  "tut_msg_tutorial_galactic_com_council",
+                                 "description":  ""
+                             },
+                   "10237":  {
+                                 "title":  "tut_msg_tutorial_galactic_com_envoys",
+                                 "description":  ""
+                             },
+                   "10238":  {
+                                 "title":  "tut_msg_tutorial_galactic_com_resolutions",
+                                 "description":  ""
+                             },
+                   "10239":  {
+                                 "title":  "tut_msg_tutorial_galactic_com_senate",
+                                 "description":  ""
+                             },
+                   "10240":  {
+                                 "title":  "tut_msg_tutorial_galactic_com_view",
+                                 "description":  ""
+                             },
+                   "10241":  {
+                                 "title":  "tut_msg_tutorial_trade_screen",
+                                 "description":  ""
+                             },
+                   "10242":  {
+                                 "title":  "tut_msg_tuturial_govermentview",
+                                 "description":  ""
+                             },
+                   "10243":  {
+                                 "title":  "tut_msg_uplift",
+                                 "description":  ""
+                             },
+                   "10244":  {
+                                 "title":  "tut_msg_victory_screen",
+                                 "description":  ""
+                             },
+                   "10245":  {
+                                 "title":  "tut_msg_war_goal",
+                                 "description":  ""
+                             },
+                   "10246":  {
+                                 "title":  "tut_msg_war_overview",
+                                 "description":  ""
+                             },
+                   "10247":  {
+                                 "title":  "tut_msg_wormhole_stations",
+                                 "description":  ""
+                             },
+                   "10248":  {
+                                 "title":  "tut_new_first_contact_intro",
+                                 "description":  ""
+                             },
+                   "10249":  {
+                                 "title":  "tut_new_first_contact_monster_success",
+                                 "description":  ""
+                             },
+                   "10250":  {
+                                 "title":  "tut_new_first_contact_other_party",
+                                 "description":  ""
+                             },
+                   "10251":  {
+                                 "title":  "tut_new_first_contact_success",
+                                 "description":  ""
+                             },
+                   "10252":  {
+                                 "title":  "tut_no_tutorial_settings",
+                                 "description":  ""
+                             },
+                   "10253":  {
+                                 "title":  "tut_observation_posts_intro",
+                                 "description":  ""
+                             },
+                   "10254":  {
+                                 "title":  "tut_observation_posts_success",
+                                 "description":  ""
+                             },
+                   "10255":  {
+                                 "title":  "tut_planetary_buildings_intro",
+                                 "description":  ""
+                             },
+                   "10256":  {
+                                 "title":  "tut_planetary_buildings_success",
+                                 "description":  ""
+                             },
+                   "10257":  {
+                                 "title":  "tut_pre_sapients_intro",
+                                 "description":  ""
+                             },
+                   "10258":  {
+                                 "title":  "tut_pre_sapients_success",
+                                 "description":  ""
+                             },
+                   "10259":  {
+                                 "title":  "tut_recruit_governor_intro",
+                                 "description":  ""
+                             },
+                   "10260":  {
+                                 "title":  "tut_recruit_governor_success",
+                                 "description":  ""
+                             },
+                   "10261":  {
+                                 "title":  "tut_recruit_scientist_intro",
+                                 "description":  ""
+                             },
+                   "10262":  {
+                                 "title":  "tut_recruit_scientist_success",
+                                 "description":  ""
+                             },
+                   "10263":  {
+                                 "title":  "tut_relics_view",
+                                 "description":  ""
+                             },
+                   "10264":  {
+                                 "title":  "tut_research_station_intro",
+                                 "description":  ""
+                             },
+                   "10265":  {
+                                 "title":  "tut_research_station_success",
+                                 "description":  ""
+                             },
+                   "10266":  {
+                                 "title":  "tut_resources_production_intro",
+                                 "description":  ""
+                             },
+                   "10267":  {
+                                 "title":  "tut_resources_production_success",
+                                 "description":  ""
+                             },
+                   "10268":  {
+                                 "title":  "tut_robot_pops_intro",
+                                 "description":  ""
+                             },
+                   "10269":  {
+                                 "title":  "tut_robot_pops_success",
+                                 "description":  ""
+                             },
+                   "10270":  {
+                                 "title":  "tut_science_ship_intro",
+                                 "description":  ""
+                             },
+                   "10271":  {
+                                 "title":  "tut_science_ship_success",
+                                 "description":  ""
+                             },
+                   "10272":  {
+                                 "title":  "tut_sector_governor_intro",
+                                 "description":  ""
+                             },
+                   "10273":  {
+                                 "title":  "tut_sector_governor_success",
+                                 "description":  ""
+                             },
+                   "10274":  {
+                                 "title":  "tut_ship_design_intro",
+                                 "description":  ""
+                             },
+                   "10275":  {
+                                 "title":  "tut_ship_design_success",
+                                 "description":  ""
+                             },
+                   "10276":  {
+                                 "title":  "tut_strategic_resources_early",
+                                 "description":  ""
+                             },
+                   "10277":  {
+                                 "title":  "tut_strategic_resources_intro",
+                                 "description":  ""
+                             },
+                   "10278":  {
+                                 "title":  "tut_strategic_resources_success",
+                                 "description":  ""
+                             },
+                   "10279":  {
+                                 "title":  "tut_survey_intro",
+                                 "description":  ""
+                             },
+                   "10280":  {
+                                 "title":  "tut_survey_success",
+                                 "description":  ""
+                             },
+                   "10281":  {
+                                 "title":  "tut_survey_system_success",
+                                 "description":  ""
+                             },
+                   "10282":  {
+                                 "title":  "tut_suvey_systems_intro",
+                                 "description":  ""
+                             },
+                   "10283":  {
+                                 "title":  "tut_technologies_intro",
+                                 "description":  ""
+                             },
+                   "10284":  {
+                                 "title":  "tut_technologies_success",
+                                 "description":  ""
+                             },
+                   "10285":  {
+                                 "title":  "tut_tile_blockers_intro",
+                                 "description":  ""
+                             },
+                   "10286":  {
+                                 "title":  "tut_tile_blockers_success",
+                                 "description":  ""
+                             },
+                   "10287":  {
+                                 "title":  "tut_uplift_reminder",
+                                 "description":  ""
+                             }
+               }
+}
